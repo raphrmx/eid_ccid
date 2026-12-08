@@ -7,6 +7,9 @@ import 'package:eid_ccid_example/src/widgets/id_card.dart';
 import 'package:eid_ccid_example/src/widgets/pin_pad.dart';
 import 'package:eid_ccid_example/src/widgets/reader_stage.dart';
 import 'package:eid_ccid_example/src/widgets/result_panels.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// The reader, the card to put in it, and what to do with the card.
