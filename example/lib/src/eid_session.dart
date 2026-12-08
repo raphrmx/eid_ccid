@@ -362,7 +362,7 @@ class EidSession extends ChangeNotifier {
     _pinEntry = null;
     if (!pinRequested) return;
     pinRequested = false;
-    entry?.complete(null);
+    entry?.complete();
     if (!_disposed) notifyListeners();
   }
 
@@ -544,7 +544,7 @@ class EidSession extends ChangeNotifier {
     _disposed = true;
     final entry = _pinEntry;
     _pinEntry = null;
-    entry?.complete(null);
+    entry?.complete();
     _subscription?.cancel();
     _watcher?.dispose();
     apduLog.dispose();
